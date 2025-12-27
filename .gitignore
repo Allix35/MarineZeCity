@@ -1,0 +1,16 @@
+# All-in-One WP Migration backups
+wp-content/ai1wm-backups/
+*.wpress
+
+# Cache & temp WordPress
+wp-content/ai1wm-backups/
+*.wpress
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
