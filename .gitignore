@@ -1,16 +1,22 @@
-# All-in-One WP Migration backups
+# WP backups / migration
 wp-content/ai1wm-backups/
 *.wpress
 
-# Cache & temp WordPress
-wp-content/ai1wm-backups/
-*.wpress
+# Uploads (souvent très lourd)
+wp-content/uploads/
+
+# Cache / temp
 wp-content/cache/
 wp-content/upgrade/
 wp-content/upgrade-temp-backup/
 
-# IDE / OS
-.vscode/
+# Logs
+*.log
+
+# OS / editor
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+
 
