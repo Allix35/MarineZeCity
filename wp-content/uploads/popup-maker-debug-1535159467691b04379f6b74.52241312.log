@@ -1,0 +1,6 @@
+Popup Maker Debug Logs:
+2025-11-17 12:17:11 - Log file initialized
+2025-11-17 12:17:11 - Cannot access cache file when tested. Tested file: http://localhost:8080/wp-content/uploads/pum/pum-site-styles.css Error given: cURL error 7: Failed to connect to localhost port 8080 after 0 ms: Could not connect to server
+2025-12-02 09:27:44 - Cannot access cache file when tested. Tested file: http://localhost:8080/wp-content/uploads/pum/pum-site-styles.css Error given: cURL error 7: Failed to connect to localhost port 8080 after 1 ms: Could not connect to server
+2025-12-02 09:27:45 - Cannot access cache file when tested. Tested file: http://localhost:8080/wp-content/uploads/pum/pum-site-styles.css Error given: cURL error 7: Failed to connect to localhost port 8080 after 1 ms: Could not connect to server
+2025-12-02 09:27:45 - Cannot access cache file when tested. Tested file: http://localhost:8080/wp-content/uploads/pum/pum-site-scripts.js Error given: cURL error 7: Failed to connect to localhost port 8080 after 0 ms: Could not connect to server
